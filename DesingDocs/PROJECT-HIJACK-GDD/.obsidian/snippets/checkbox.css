@@ -1,0 +1,4 @@
+body {
+  --checklist-done-decoration: underline;
+  --checklist-done-color: var(--interactive-accent);
+}

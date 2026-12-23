@@ -1,0 +1,89 @@
+filters:
+  and:
+    - 'tipo != "capitolo"'
+    - not:
+        - 'file.folder.contains("Modelli")'
+properties:
+  file.name:
+    displayName: Nome
+  priorita:
+    displayName: Priorità
+  novita:
+    displayName: Novità
+  intensita:
+    displayName: Intensità
+  ruolo:
+    displayName: Ruolo
+  salute:
+    displayName: Salute
+  danno:
+    displayName: Danno
+  numero:
+    displayName: N.
+  durata:
+    displayName: Durata
+  stato:
+    displayName: Stato
+  responsabile:
+    displayName: Responsabile
+  data:
+    displayName: Data
+  build:
+    displayName: Build
+  persone:
+    displayName: Persone
+views:
+  - type: table
+    name: Meccaniche
+    filters:
+      and:
+        - 'tipo == "meccanica"'
+    order:
+      - file.name
+      - priorita
+      - stato
+      - responsabile
+  - type: table
+    name: Nemici
+    filters:
+      and:
+        - 'tipo == "nemico"'
+    order:
+      - file.name
+      - ruolo
+      - salute
+      - danno
+      - stato
+  - type: table
+    name: Livelli
+    filters:
+      and:
+        - 'tipo == "livello"'
+    order:
+      - file.name
+      - numero
+      - novita
+      - durata
+      - intensita
+      - priorita
+      - stato
+  - type: table
+    name: Personaggi
+    filters:
+      and:
+        - 'tipo == "personaggio"'
+    order:
+      - file.name
+      - ruolo
+      - stato
+  - type: table
+    name: Playtest
+    filters:
+      and:
+        - 'tipo == "playtest"'
+    order:
+      - file.name
+      - data
+      - build
+      - persone
+      - stato

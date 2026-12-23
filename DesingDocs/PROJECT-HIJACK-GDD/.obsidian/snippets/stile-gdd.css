@@ -1,0 +1,2 @@
+/* Aspetto dei testi guida */
+.callout[data-callout="guida"] { --callout-color: 179, 71, 29; --callout-icon: lucide-compass; font-size: 0.9em; }

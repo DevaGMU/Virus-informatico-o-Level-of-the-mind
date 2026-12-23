@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="900" height="630" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#f3ebe0">
+<defs>
+<pattern id="tile" width="30" height="30" patternUnits="userSpaceOnUse"><rect width="30" height="30" fill="#4a1729"/><rect width="28" height="28" fill="#3d1222"/><rect x="5" y="5" width="7" height="7" fill="#521a2e"/></pattern>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#c8ff3a" stroke-opacity=".14"/></pattern>
+<linearGradient id="fire" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd23a"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient>
+</defs>
+<rect width="300" height="420" fill="url(#tile)"/><rect x="300" width="300" height="420" fill="#12040a"/><rect x="300" width="300" height="420" fill="url(#grid)"/>
+<rect width="300" height="58" fill="url(#fire)"/>
+<path d="M0 20H300M0 40H300M40 0V20M120 0V20M200 0V20M280 0V20M80 20V40M160 20V40M240 20V40M40 40V58M120 40V58M200 40V58M280 40V58" stroke="#ff6a1a" stroke-opacity=".6"/>
+<rect x="301" y="1" width="298" height="56" fill="none" stroke="#ff6a1a" stroke-width="2"/>
+<rect x="50" y="170" width="80" height="44" fill="#7d3a4e"/><rect x="50" y="214" width="80" height="38" fill="#521a2e"/>
+<rect x="58" y="224" width="6" height="6" fill="#c8ff3a"/><rect x="70" y="224" width="6" height="6" fill="#ffd23a"/><rect x="58" y="236" width="60" height="3" fill="#3d1222"/>
+<rect x="175" y="95" width="70" height="38" fill="#7d3a4e"/><rect x="175" y="133" width="70" height="32" fill="#521a2e"/>
+<g fill="none" stroke="#c8ff3a" stroke-width="2"><rect x="380" y="180" width="80" height="44"/><rect x="380" y="224" width="80" height="38"/><rect x="480" y="95" width="70" height="38"/><rect x="480" y="133" width="70" height="32"/></g>
+<rect x="232" y="292" width="14" height="40" fill="#7d3a4e"/><rect x="354" y="292" width="14" height="40" fill="none" stroke="#c8ff3a" stroke-width="2"/>
+<g stroke="#ff3d3d" stroke-width="3"><path d="M246 300H354M246 312H354M246 324H354"/></g>
+<g transform="translate(205 215)"><g transform="rotate(170)"><path d="M0 0L150-48A158 158 0 0 1 150 48Z" fill="#ffd23a" fill-opacity=".22" stroke="#ffd23a" stroke-opacity=".5"/></g><ellipse cx="0" cy="16" rx="13" ry="5" fill="#12040a" fill-opacity=".6"/><path d="M-9-6L9-6L7 14L-7 14Z" fill="#8f9aa6"/><path d="M-9-6L0-6L-1 14L-7 14Z" fill="#5f6873"/><rect x="-6" y="-18" width="12" height="11" fill="#c9cfd6"/></g>
+<g transform="translate(520 330)"><g transform="rotate(190)"><path d="M0 0L130-42A137 137 0 0 1 130 42Z" fill="none" stroke="#ffd23a" stroke-width="1.5"/></g><g fill="none" stroke="#f3ebe0" stroke-width="2"><path d="M-9-6L9-6L7 14L-7 14Z"/><rect x="-6" y="-18" width="12" height="11"/></g></g>
+<g transform="translate(92 300)"><ellipse cx="0" cy="16" rx="14" ry="5" fill="#12040a" fill-opacity=".6"/><path d="M0-14L-14 0L-4 14L4 14L14 0Z" fill="#c8ff3a"/><path d="M0-14L-14 0L-4 14L0 4Z" fill="#8fbf22"/><path d="M0-14V-22M-14 0H-22M14 0H22M-4 14L-8 21M4 14L8 21" stroke="#c8ff3a" stroke-width="2"/></g>
+<g fill="#12040a" fill-opacity=".82"><rect x="8" y="64" width="160" height="20"/><rect x="44" y="326" width="116" height="20"/><rect x="150" y="238" width="146" height="20"/><rect x="246" y="338" width="98" height="20"/><rect x="40" y="148" width="122" height="20"/><rect x="8" y="392" width="84" height="20"/><rect x="516" y="392" width="76" height="20"/></g>
+<text x="14" y="78">Firewall: muro di fuoco</text><text x="50" y="340">Virus (giocatore)</text><text x="156" y="252">Guardia e cono visivo</text><text x="252" y="352">Gate di firma</text><text x="46" y="162">Blocco: copertura</text><text x="14" y="406">Dettagliato</text><text x="522" y="406">Stile Tron</text>
+<path d="M300 58V420" stroke="#f3ebe0" stroke-opacity=".35" stroke-dasharray="6 6"/>
+</svg>

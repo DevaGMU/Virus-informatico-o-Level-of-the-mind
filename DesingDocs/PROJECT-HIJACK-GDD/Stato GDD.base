@@ -1,0 +1,67 @@
+filters:
+  and:
+    - 'tipo == "capitolo"'
+    - not:
+        - 'file.folder.contains("Modelli")'
+properties:
+  file.name:
+    displayName: Nome
+  stato:
+    displayName: Stato
+  responsabile:
+    displayName: Responsabile
+  pitch:
+    displayName: Pitch
+  scuola:
+    displayName: Scuola
+  produzione:
+    displayName: Produzione
+views:
+  - type: table
+    name: Tutti
+    order:
+      - file.name
+      - stato
+      - responsabile
+      - pitch
+      - scuola
+      - produzione
+  - type: table
+    name: Pitch
+    filters:
+      and:
+        - 'pitch != "No"'
+    order:
+      - file.name
+      - stato
+      - responsabile
+      - pitch
+  - type: table
+    name: Scuola
+    filters:
+      and:
+        - 'scuola != "No"'
+    order:
+      - file.name
+      - stato
+      - responsabile
+      - scuola
+  - type: table
+    name: Produzione
+    filters:
+      and:
+        - 'produzione != "No"'
+    order:
+      - file.name
+      - stato
+      - responsabile
+      - produzione
+  - type: table
+    name: Ancora aperti
+    filters:
+      and:
+        - 'stato != "Fatto"'
+    order:
+      - file.name
+      - stato
+      - responsabile
