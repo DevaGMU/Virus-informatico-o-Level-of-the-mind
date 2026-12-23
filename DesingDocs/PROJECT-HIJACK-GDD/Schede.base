@@ -1,8 +1,8 @@
 filters:
   and:
-    - 'tipo != "capitolo"'
+    - tipo != "capitolo"
     - not:
-        - 'file.folder.contains("Modelli")'
+        - file.folder.contains("Modelli")
 properties:
   file.name:
     displayName: Nome
@@ -37,7 +37,7 @@ views:
     name: Meccaniche
     filters:
       and:
-        - 'tipo == "meccanica"'
+        - tipo == "meccanica"
     order:
       - file.name
       - priorita
@@ -47,7 +47,7 @@ views:
     name: Nemici
     filters:
       and:
-        - 'tipo == "nemico"'
+        - tipo == "nemico"
     order:
       - file.name
       - ruolo
@@ -58,7 +58,7 @@ views:
     name: Livelli
     filters:
       and:
-        - 'tipo == "livello"'
+        - tipo == "livello"
     order:
       - file.name
       - numero
@@ -71,7 +71,7 @@ views:
     name: Personaggi
     filters:
       and:
-        - 'tipo == "personaggio"'
+        - tipo == "personaggio"
     order:
       - file.name
       - ruolo
@@ -80,7 +80,7 @@ views:
     name: Playtest
     filters:
       and:
-        - 'tipo == "playtest"'
+        - tipo == "playtest"
     order:
       - file.name
       - data

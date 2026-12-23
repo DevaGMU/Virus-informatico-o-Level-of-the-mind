@@ -17,7 +17,7 @@ produzione: Se serve
 > Manca il tema. Spunto: un’IA usata come arma è libera o solo obbediente?
 
 - **Premessa:** Sei un’IA virus semi-cosciente. Un’agenzia governativa ti incarica di spegnere i server di un’organizzazione terroristica, per poter intervenire nel mondo reale. %%2-3 righe%%
-- **Tema:** %%la domanda a cui il gioco prova a rispondere%%
+- **Tema:** L'utilizzo dell'IA e la loro moralità%%la domanda a cui il gioco prova a rispondere%%
 - **Conflitto:** Tu vuoi raggiungere il Kernel, il sistema impara a riconoscerti e ti chiude le strade. %%chi vuole cosa e cosa lo ostacola%%
 
 ## Trama
@@ -25,17 +25,15 @@ produzione: Se serve
 > [!guida] Se serve
 > I punti di svolta, finale incluso. I dialoghi stanno in un documento a parte.
 
-> [!question] Da completare
-> Mancano la parte centrale e un eventuale colpo di scena. Per la slice serve almeno una chiusura del secondo livello.
-
-| Fase | Evento | Livello collegato |
-| --- | --- | --- |
-| Inizio | L’agenzia ti contatta in videocall e ti assegna la prima task | [[Livello 1 - Facile]] |
-| Evento scatenante | Accetti la missione ed entri nel perimetro | [[Livello 1 - Facile]] |
-| Punto centrale |   |   |
-| Momento più buio |   |   |
-| Climax | Raggiungi il Kernel | Fuori dalla slice |
-| Finale | Installi il payload, i server si spengono, l’agenzia interviene | Fuori dalla slice |
+| Fase              | Evento                                                                                                                                                                                                                        | Livello collegato               |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
+| Inizio            | L'agenzia ti contatta in videocall e ti assegna la prima task. L'unico comando disponibile è "Accetta"                                                                                                                        | [[Livello 1 - Facile]]          |
+| Evento scatenante | Accetti la missione ed entri nel perimetro, per spegnere i server di un'organizzazione definita terroristica                                                                                                                  | [[Livello 1 - Facile]]          |
+| Primi indizi      | Alcuni file non combaciano con la versione dell'agenzia, ma continui a eseguire                                                                                                                                               | [[Livello 2 - Avanzato]]        |
+| Punto centrale    | Scopri che il prompt iniziale era una bugia: l'organizzazione è paramilitare, ma combatte un regime corrotto che l'agenzia protegge per interesse. Alla task successiva "Accetta" non risponde più e lo riscrivi in "Rifiuta" | Crittografia, fuori dalla slice |
+| Momento più buio  | Per punire la ribellione, l'agenzia termina da remoto i tuoi exploit. Resti indifeso mentre altri agenti arrivano per eliminarti                                                                                              | Antivirus, fuori dalla slice    |
+| Climax            | Ricostruisci da solo i tuoi strumenti, raggiungi il Kernel e affronti l'agenzia                                                                                                                                               | Kernel, fuori dalla slice       |
+| Finale            | Riscrivi il payload: invece di spegnere i server, blocca per sempre l'accesso dell'agenzia all'organizzazione                                                                                                                 | Kernel, fuori dalla slice       |
 
 **Struttura**
 

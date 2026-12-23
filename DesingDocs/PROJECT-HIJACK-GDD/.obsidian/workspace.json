@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "GDD/02 Visione.md",
+                "file": "00 Inizio.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "02 Visione"
+              "title": "00 Inizio"
             }
           }
         ]
@@ -193,8 +193,26 @@
   },
   "active": "0054bba9191f97d0",
   "lastOpenFiles": [
-    "GDD/01 Scheda del documento.md",
+    "GDD/08 Narrativa.md",
+    "Livelli/Livello 2 - Avanzato.md",
+    "Meccaniche/Riscrittura.md",
     "GDD/02 Visione.md",
-    "00 Inizio.md"
+    "GDD/01 Scheda del documento.md",
+    "00 Inizio.md",
+    "Playtest/Playtest 1 - Tempi e firma.md",
+    "Personaggi/Il virus.md",
+    "Personaggi/Agente di contatto.md",
+    "Nemici/Guardia.md",
+    "Moduli genere/Genere - Stealth.md",
+    "Modelli/Modello Livello.md",
+    "Meccaniche/Stanze super protette.md",
+    "Meccaniche/Test.md",
+    "Schede.base",
+    "Meccaniche/Gate di firma.md",
+    "Meccaniche/CQB e camuffamento.md",
+    "Livelli/Livello 1 - Facile.md",
+    "GDD/04 Intento di design.md",
+    "GDD/03 Mercato e pubblico.md",
+    "Allegati/mockup-livello.svg"
   ]
 }

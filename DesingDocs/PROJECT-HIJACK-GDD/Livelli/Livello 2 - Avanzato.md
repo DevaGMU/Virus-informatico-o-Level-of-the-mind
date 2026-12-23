@@ -34,6 +34,8 @@ Dal testo di esempio del pitch: il gate del settore B ti riconoscerebbe, trova l
 - **Oggetti:** arma, munizioni
 - **Meccaniche usate:** [[CQB e camuffamento]], [[Eliminazione con armi]], [[Evasione]], [[Firma virale]], [[Gate di firma]]
 
+## Chiusura della slice
+Trovi un file che contraddice la versione dell'agenzia. Arriva una nuova videocall e lo schermo si chiude sul pulsante "Accetta".
 ## Controllo
 - [ ] L'obiettivo è chiaro entro pochi secondi
 - [ ] I punti di riferimento sono visibili
