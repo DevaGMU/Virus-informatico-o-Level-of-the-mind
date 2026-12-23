@@ -1,0 +1,2 @@
+/* Attiva per nascondere tutti i testi guida, anche nel PDF */
+.callout[data-callout="guida"] { display: none !important; }

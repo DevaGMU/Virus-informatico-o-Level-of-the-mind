@@ -1,0 +1,8 @@
+{
+  "enabledCssSnippets": [
+    "stile-gdd",
+    "checkbox",
+    "stile-pitch-hijack"
+  ],
+  "showRibbon": true
+}
