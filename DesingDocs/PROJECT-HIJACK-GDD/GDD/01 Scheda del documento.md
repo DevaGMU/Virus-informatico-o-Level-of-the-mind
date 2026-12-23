@@ -41,29 +41,29 @@ produzione: Sì
 > [!guida] Se serve
 > Termini propri del gioco e sigle. Un termine, un solo significato in tutto il documento.
 
-| Termine | Definizione |
-| --- | --- |
-| Firma virale | Traccia che ogni azione lascia nel sistema. Più ripeti un’azione, meno funziona |
-| Firma assunta | Identità della guardia messa in sleep, valida 15 secondi. Non inganna i gate |
-| CQB | Attacco corpo a corpo silenzioso: mette la guardia in sleep, non la elimina |
-| Sleep mode | Stato della guardia dopo il CQB, dura 20 secondi |
-| Gate di firma | Laser che legge la firma digitale e fa scattare l’allarme |
-| Exploit | Potenziamento o dispositivo da usare, per esempio per vedere i sensi delle guardie (significato da confermare) |
-| Strato | Livello di protezione del sistema: Perimetro, Firewall, Crittografia, Antivirus, Kernel |
-| Quarantena | Stanza trappola a tempo in cui finisci alla prima morte |
-| Kernel | Cuore del sistema e obiettivo finale, dove installi il payload |
-| Ping | Segnale di traffico anomalo: è il “rumore” del mondo di gioco |
+| Termine       | Definizione                                                                                                    |
+| ------------- | -------------------------------------------------------------------------------------------------------------- |
+| Firma virale  | Traccia che ogni azione lascia nel sistema. Più ripeti un’azione, meno funziona                                |
+| Firma assunta | Identità della guardia messa in sleep, valida 15 secondi. Non inganna i gate                                   |
+| CQB           | Attacco corpo a corpo silenzioso: mette la guardia in sleep, non la elimina                                    |
+| Sleep mode    | Stato della guardia dopo il CQB, dura 20 secondi                                                               |
+| Gate di firma | Laser che legge la firma digitale e fa scattare l’allarme                                                      |
+| Exploit       | Potenziamento o dispositivo da usare, per esempio per vedere i sensi delle guardie (significato da confermare) |
+| Strato        | Livello di protezione del sistema: Perimetro, Firewall, Crittografia, Antivirus, Kernel                        |
+| Quarantena    | Stanza trappola a tempo in cui finisci alla prima morte                                                        |
+| Kernel        | Cuore del sistema e obiettivo finale, dove installi il payload                                                 |
+| Ping          | Segnale di traffico anomalo: è il “rumore” del mondo di gioco                                                  |
 
 ## Documenti collegati
 
 > [!guida] Se serve
 > Il dettaglio vive fuori dal GDD: qui ci sono solo i link.
 
-| Documento | Link | Responsabile |
-| --- | --- | --- |
-| Pitch HTML | [Project Hijack](https://claude.ai/artifact/8qJ8o7CvSFYx56WkeUJ41H) | Gianluca |
-| GDD iniziale su Drive |   | Gianluca |
-| Foglio di bilanciamento |   |   |
-| Documento tecnico |   |   |
-| Bacheca attività |   |   |
-| Prototipo / build |   |   |
+| Documento               | Link                                                                | Responsabile |
+| ----------------------- | ------------------------------------------------------------------- | ------------ |
+| Pitch HTML              | [Project Hijack](https://claude.ai/artifact/8qJ8o7CvSFYx56WkeUJ41H) | Gianluca     |
+| GDD iniziale su Drive   |                                                                     | Gianluca     |
+| Foglio di bilanciamento |                                                                     |              |
+| Documento tecnico       |                                                                     |              |
+| Bacheca attività        |                                                                     |              |
+| Prototipo / build       |                                                                     |              |
